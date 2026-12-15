@@ -1,1 +1,1 @@
-# tugas1-contributing-minggu10
+# Dokumentasi Standar Git Proyek
